@@ -1,0 +1,15 @@
+{
+  "name": "imd-tree-operator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check:seed": "node tools/check.mjs seed",
+    "check:snapshot": "node tools/check.mjs snapshot",
+    "check:judges": "node tools/check.mjs judges",
+    "check:oracle": "node tools/check.mjs oracle",
+    "check:workflow": "node tools/check.mjs workflow",
+    "check:acceptance": "node tools/check.mjs acceptance"
+  }
+}
